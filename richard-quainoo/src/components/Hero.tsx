@@ -18,6 +18,7 @@ export default function Hero() {
           <p className="text-xl md:text-2xl text-[var(--color-text-secondary)] font-medium max-w-2xl">
             Analytics Engineer | AI & Data Consultant | AI Trainer & Speaker
           </p>
+          <p className="text-base md:text-lg font-semibold text-white -mt-2">Founder, <span className="text-blue-400">MAV Technology Solutions</span></p>
           
           <p className="text-[var(--color-text-secondary)] max-w-xl leading-relaxed">
             I help organisations build scalable data pipelines, implement AI & Data Analytics solutions, and train teams to leverage data for sustainable growth.
