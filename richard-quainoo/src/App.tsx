@@ -26,7 +26,7 @@ export default function App() {
 
       <div className="relative z-10 flex flex-col w-full">
         <nav className="flex justify-between items-center px-6 py-6 max-w-6xl mx-auto w-full backdrop-blur-sm sticky top-0 z-50 border-b border-transparent transition-all">
-          <a href="#" aria-label="MAV Technology Solutions, back to top" className="flex items-center"><img src="https://raw.githubusercontent.com/Richie123456/Website-images/main/MAV-Logo-white-transparent.png" alt="MAV Technology Solutions" className="h-10 md:h-12 w-auto" /></a>
+          <a href="#" aria-label="MAV Technology Solutions, back to top" className="flex items-center"><img src="https://raw.githubusercontent.com/Richie123456/Website-images/main/MAV-Logo-wordmark-white.svg" alt="MAV Technology Solutions" className="h-10 md:h-12 w-auto" /></a>
           <div className="hidden md:flex gap-8 text-sm font-medium text-[var(--color-text-secondary)]">
             <a href="#services" className="hover:text-white transition-colors">Services</a>
             <a href="#experience" className="hover:text-white transition-colors">Experience</a>
